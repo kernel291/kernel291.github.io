@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象餐谋传媒_餐饮品牌营销策划_餐饮短视频内容运营</title>
+<meta name="description" content="大象餐谋传媒专注餐饮品牌营销策划与短视频内容运营，为区域餐饮门店提供品牌定位、门店视觉、达人探店与私域增长的一体化服务。">
+<meta name="keywords" content="大象餐谋传媒,餐饮品牌营销策划,餐饮短视频内容运营,餐饮门店增长">
+<link rel="canonical" href="https://www.daxiangcanmou.com/">
+<style>
+:root{
+  --brand:#12564d;
+  --brand-2:#1c7a6c;
+  --brand-light:#e6f2ef;
+  --accent:#e8823a;
+  --accent-dark:#c9651f;
+  --ink:#1b2422;
+  --ink-soft:#4d5a57;
+  --line:#d6e2df;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,86,77,.10);
+  --shadow-lg:0 16px 40px rgba(18,86,77,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);color:var(--brand);}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-alt{background:var(--white);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-dark);font-weight:700;margin-bottom:.6em;
+}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;z-index:999;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em;}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent) 160%);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+}
+.logo small{display:block;font-size:.68rem;color:var(--ink-soft);font-weight:500;letter-spacing:.14em;}
+.nav-list{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:9px 13px;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand);}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;padding:10px 18px!important;
+  border-radius:999px!important;font-weight:700!important;
+  box-shadow:0 6px 16px rgba(18,86,77,.22);transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-2)!important;transform:translateY(-1px);}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(232,130,58,.20),transparent 62%),
+    radial-gradient(760px 400px at 0% 0%,rgba(28,122,108,.16),transparent 60%),
+    linear-gradient(180deg,#f6faf9 0%,#eaf3f0 100%);
+  padding:clamp(44px,6vw,80px) 0 clamp(48px,6vw,72px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero h1{margin-bottom:.4em;}
+.hero h1 .hl{
+  background:linear-gradient(transparent 62%,rgba(232,130,58,.35) 62%);
+  padding:0 4px;border-radius:2px;
+}
+.hero .lead{max-width:56ch;}
+.hero-tags{list-style:none;padding:0;margin:18px 0 26px;display:flex;flex-wrap:wrap;gap:9px;}
+.hero-tags li{
+  background:var(--white);border:1px solid var(--line);color:var(--brand);
+  font-size:.85rem;font-weight:600;padding:6px 13px;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(18,86,77,.24);}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,86,77,.3);}
+.btn-ghost{background:var(--white);color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid var(--white);background:var(--white);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(18,86,77,.93);color:#fff;
+  font-size:.82rem;font-weight:600;padding:9px 14px;border-radius:10px;line-height:1.4;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px;}
+.hero-stats div{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center;}
+.hero-stats b{display:block;font-size:1.3rem;color:var(--brand);}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft);}
+
+/* cards & grids */
+.grid{display:grid;gap:clamp(16px,2.4vw,24px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card h3{margin-bottom:.45em;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;
+  background:var(--brand-light);color:var(--brand);font-weight:800;font-size:.92rem;margin-bottom:12px;
+}
+.card-media{padding:0;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card-media:hover img{transform:scale(1.05);}
+.card-media .body{padding:18px 20px 22px;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--brand-light);color:var(--brand);padding:3px 10px;border-radius:999px;margin-bottom:10px;
+}
+
+/* filter + search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;}
+.chip{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(18,86,77,.22);}
+.search-box{margin-left:auto;position:relative;width:min(300px,100%);}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(28,122,108,.18);}
+.search-box::before{content:"🔍";position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);padding:40px 20px;
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* list rows */
+.row-card{
+  display:grid;grid-template-columns:150px 1fr;gap:20px;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:16px;transition:box-shadow .25s,transform .25s;
+}
+.row-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+.row-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;}
+.row-card h3{margin-bottom:.35em;}
+.row-card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+.meta{display:flex;flex-wrap:wrap;gap:14px;font-size:.8rem;color:var(--ink-soft);margin-top:10px;}
+.meta span{display:inline-flex;align-items:center;gap:5px;}
+.icon-btn{background:none;border:none;cursor:pointer;font-size:.8rem;color:var(--ink-soft);display:inline-flex;gap:5px;align-items:center;padding:4px 8px;border-radius:8px;font-family:inherit;transition:background .2s,color .2s;}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand);}
+.icon-btn.liked{color:var(--accent-dark);font-weight:700;}
+.icon-btn.faved{color:var(--brand);font-weight:700;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:17px 20px;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:14px;font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ind{color:var(--accent-dark);font-size:1.25rem;transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 20px 18px;margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand) 0%,var(--brand-2) 62%,#2a8b7a 100%);
+  color:#fff;border-radius:20px;padding:clamp(28px,4.6vw,52px);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:rgba(232,130,58,.28);right:-90px;bottom:-140px;filter:blur(6px);
+}
+.cta-band h2{color:#fff;position:relative;}
+.cta-band p{color:rgba(255,255,255,.9);max-width:60ch;position:relative;}
+.cta-band .hero-actions{position:relative;}
+.cta-band .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+.cta-band .btn-primary:hover{background:var(--accent-dark);}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+
+/* footer */
+.site-footer{background:#103f38;color:#cbe2dd;padding:clamp(40px,5.5vw,64px) 0 26px;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(22px,3vw,42px);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+.site-footer a{color:#cbe2dd;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:34px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#9fc3bc;
+}
+.footer-note{max-width:44ch;color:#a9c9c3;}
+
+/* toast + backtotop */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:200;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:150;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* breakpoints */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:grid;}
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--white);border-bottom:1px solid var(--line);padding:10px 4vw 18px;
+    gap:2px;box-shadow:var(--shadow);display:none;
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:12px 14px;border-radius:10px;}
+  .nav-cta{margin-top:8px;text-align:center;}
+  .nav-wrap{position:relative;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .row-card{grid-template-columns:1fr;}
+  .row-card img{aspect-ratio:16/9;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:8px;}
+  .hero-stats b{font-size:1.05rem;}
+  .hero-stats span{font-size:.7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  #backTop{right:12px;bottom:14px;width:42px;height:42px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="大象餐谋传媒首页">
+      <span class="mark" aria-hidden="true">象</span>
+      <span>大象餐谋传媒<small>餐饮品牌增长伙伴</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务体系</a></li>
+        <li><a href="#cases">案例观察</a></li>
+        <li><a href="#insight">行业洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">餐饮品牌营销 · 内容运营</span>
+        <h1 id="heroTitle">大象餐谋传媒：让<span class="hl">餐饮品牌</span>被看见、被记住、被选择</h1>
+        <p class="lead">大象餐谋传媒是一家聚焦餐饮赛道的品牌营销与内容运营机构，围绕品牌定位、门店视觉、短视频内容、达人探店与私域复购，搭建从“说清楚”到“卖得动”的完整链路。我们相信餐饮生意的本质是复购，而品牌是复购最稳的支点。</p>
+        <ul class="hero-tags" aria-label="核心服务标签">
+          <li>餐饮品牌营销策划</li>
+          <li>餐饮短视频内容运营</li>
+          <li>门店视觉与空间叙事</li>
+          <li>达人探店分发</li>
+          <li>私域复购体系</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">预约一次品牌诊断</a>
+          <a href="#cases" class="btn btn-ghost">查看案例观察</a>
+        </div>
+        <div class="hero-stats" aria-label="服务数据概览">
+          <div><b>7年</b><span>餐饮内容深耕</span></div>
+          <div><b>240+</b><span>服务门店与品牌</span></div>
+          <div><b>1.8亿</b><span>内容累计曝光</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="餐饮店内明亮整洁的用餐空间，服务员正在为顾客上菜，体现大象餐谋传媒的门店视觉服务" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">一店一策 · 内容先行<br>餐饮品牌营销策划从门店现场开始</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <span class="eyebrow">关于大象餐谋传媒</span>
+      <h2 id="aboutTitle">懂餐饮的内容团队，才敢谈品牌增长</h2>
+      <p class="lead" style="max-width:70ch;">餐饮行业的营销，很少输在“不会拍视频”，更多输在“说不清自己是谁”。大象餐谋传媒把品牌策略与内容执行放在同一张桌子上讨论：先厘清卖什么、卖给谁、和隔壁有什么不同，再决定镜头怎么拍、话术怎么说、投放怎么排。</p>
+      <div class="grid grid-3" style="margin-top:34px;">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>从门店现场出发</h3>
+          <p>团队会进店蹲点，观察动线、座位、出餐节奏与顾客对话，把真实的门店细节转成可传播的品牌素材，而不是套用模板化的营销话术。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>内容与经营同频</h3>
+          <p>短视频不是孤立的曝光动作。我们让内容节奏与上新节奏、节日节点、会员活动对齐，使流量进入门店后有承接、有转化、有复购。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>长期主义的方法</h3>
+          <p>不追求一次性爆款，而是沉淀可复用的品牌资产：一致的视觉语言、稳定的内容选题库、可复盘的投放数据与门店执行手册。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <span class="eyebrow">服务体系</span>
+      <h2 id="servicesTitle">大象餐谋传媒的四段式餐饮营销方法</h2>
+      <p class="lead" style="max-width:68ch;">我们把餐饮品牌营销策划拆成四个可交付阶段，每个阶段都有清晰的产出物与验收标准，避免“做了很多动作，却说不清效果”。</p>
+      <div class="grid grid-2" style="margin-top:32px;">
+        <article class="card">
+          <span class="tag">阶段一</span>
+          <h3>品牌定位与话语体系</h3>
+          <p>梳理品类机会、客群画像与竞争差异，输出品牌一句话定位、核心卖点分层、菜单叙事结构与门店服务话术，让每位店员都能用同一套语言介绍自己。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阶段二</span>
+          <h3>门店视觉与内容资产</h3>
+          <p>围绕招牌菜、用餐场景与品牌色，完成视觉拍摄、空间导视优化与内容素材库搭建，形成可持续更新的餐饮短视频内容运营素材池。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阶段三</span>
+          <h3>短视频与达人分发</h3>
+          <p>制定账号选题矩阵与发布节奏，匹配本地生活达人进行探店内容共创，并按门店三公里范围做流量校准，控制获客成本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阶段四</span>
+          <h3>私域承接与复购设计</h3>
+          <p>设计会员分层、到店权益与节日召回机制，把一次性到店客流转为可触达的复购人群，让品牌投入沉淀为长期经营资产。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <span class="eyebrow">案例观察</span>
+      <h2 id="casesTitle">不同餐饮业态里，大象餐谋传媒怎么做内容</h2>
+      <p class="lead" style="max-width:66ch;">以下为不同业态的内容思路摘录，可按业态筛选或搜索关键词，快速定位与你门店更接近的做法。</p>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="正餐" aria-pressed="false">正餐</button>
+        <button class="chip" data-filter="火锅" aria-pressed="false">火锅</button>
+        <button class="chip" data-filter="轻食" aria-pressed="false">轻食</button>
+        <button class="chip" data-filter="烘焙" aria-pressed="false">烘焙</button>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词，如“招牌菜”" aria-label="搜索案例关键词">
+        </div>
+      </div>
+
+      <div class="grid" id="caseGrid">
+        <article class="card card-media" data-cat="正餐" data-key="正餐 招牌菜 家宴 品牌故事">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" alt="中式正餐厅内摆盘精致的招牌菜，用于展示大象餐谋传媒的招牌菜内容策划" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">正餐</span>
+            <h3>区域家常菜：把“招牌菜”讲成家宴故事</h3>
+            <p>围绕一道传承菜做系列内容，用备料、火候、上桌三个镜头讲清差异，再以家庭聚餐场景承接转化，门店周末预订明显回升。</p>
+          </div>
+        </article>
+        <article class="card card-media" data-cat="火锅" data-key="火锅 锅底 排队 夜间场景 探店">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="翻滚的火锅锅底与新鲜食材，展示大象餐谋传媒火锅品牌的短视频选题" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">火锅</span>
+            <h3>川味火锅：用锅底细节建立信任感</h3>
+            <p>把镜头对准炒料、牛油与食材验收，用“看得见的干净”回应顾客顾虑，并配合夜间探店内容，带动晚间时段客流。</p>
+          </div>
+        </article>
+        <article class="card card-media" data-cat="轻食" data-key="轻食 减脂 上班族 午餐 健康">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="色彩清新的轻食沙拉碗，用于展示大象餐谋传媒轻食品类的内容运营思路" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">轻食</span>
+            <h3>轻食品牌：为上班族设计“午餐决策”</h3>
+            <p>以热量标注、搭配建议与出餐速度为核心信息，做成一周午餐推荐系列，降低选择成本，提升写字楼商圈的复购频次。</p>
+          </div>
+        </article>
+        <article class="card card-media" data-cat="烘焙" data-key="烘焙 面包 出炉 早晨 香气">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="刚出炉的烘焙面包陈列在木托盘上，体现大象餐谋传媒烘焙品牌的内容策划" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">烘焙</span>
+            <h3>社区烘焙：把“出炉时间”做成固定期待</h3>
+            <p>用每日固定出炉时段构建内容节奏，配合香气与切面特写，培养周边居民的到店习惯，形成稳定的早间与下午茶客流。</p>
+          </div>
+        </article>
+        <article class="card card-media" data-cat="正餐" data-key="正餐 商务宴请 包间 服务 场景">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="适合商务宴请的餐厅包间陈设，展示大象餐谋传媒对正餐场景的内容表达" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">正餐</span>
+            <h3>商务宴请：把“有面子”说成具体服务</h3>
+            <p>将包间配置、上菜节奏与主宾照顾流程拍成可视化内容，用细节替代空泛形容词，帮助门店承接高客单宴请需求。</p>
+          </div>
+        </article>
+        <article class="card card-media" data-cat="轻食" data-key="轻食 咖啡 下午茶 空间 打卡">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="咖啡与轻食组合的下午茶桌面，用于呈现大象餐谋传媒的空间内容策划" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">轻食</span>
+            <h3>咖啡轻食：用空间氛围延长停留时间</h3>
+            <p>围绕光线、座位与背景音乐做场景内容，把“适合坐一下午”变成可感知的画面，提升下午时段的坪效与分享意愿。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有匹配的案例，换个关键词试试，或直接在下方预约沟通。</div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <span class="eyebrow">行业洞察</span>
+      <h2 id="insightTitle">2026 年餐饮内容的三条现实判断</h2>
+      <p class="lead" style="max-width:66ch;">大象餐谋传媒在服务过程中持续记录行业变化，以下是近期观察到的三条趋势，供餐饮经营者参考。</p>
+      <div style="display:grid;gap:16px;margin-top:30px;">
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="餐厅后厨团队协作备餐的场景，对应餐饮内容真实感趋势" width="600" height="450" loading="lazy">
+          <div>
+            <h3>真实感比精致感更值钱</h3>
+            <p>顾客对“摆拍式”餐饮内容逐渐免疫，后厨、备餐、员工对话等真实片段更容易建立信任。内容团队需要具备进店拍摄与现场抓取的能力，而不是只在摄影棚里完成。</p>
+            <div class="meta">
+              <span>内容策略</span><span>2026 观察</span>
+              <button class="icon-btn js-like" type="button" aria-label="点赞这条洞察">👍 <span class="like-num">128</span></button>
+              <button class="icon-btn js-fav" type="button" aria-label="收藏这条洞察">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="顾客在餐厅使用手机扫码点单，体现本地生活流量承接趋势" width="600" height="450" loading="lazy">
+          <div>
+            <h3>本地流量正在被重新分配</h3>
+            <p>平台推荐机制更偏向稳定更新的账号与真实评价，单次投放的边际效果下降。餐饮品牌营销策划需要把账号运营、达人合作与门店评价管理放到同一套节奏里。</p>
+            <div class="meta">
+              <span>流量结构</span><span>2026 观察</span>
+              <button class="icon-btn js-like" type="button" aria-label="点赞这条洞察">👍 <span class="like-num">96</span></button>
+              <button class="icon-btn js-fav" type="button" aria-label="收藏这条洞察">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="row-card">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80" alt="朋友聚餐举杯的温馨画面，对应餐饮私域复购趋势" width="600" height="450" loading="lazy">
+          <div>
+            <h3>复购设计要前置到内容里</h3>
+            <p>从第一条内容开始就思考“顾客下次为什么再来”。会员权益、节日召回与新品预告应当与内容选题同步规划，而不是等流量来了再补承接。</p>
+            <div class="meta">
+              <span>复购设计</span><span>2026 观察</span>
+              <button class="icon-btn js-like" type="button" aria-label="点赞这条洞察">👍 <span class="like-num">154</span></button>
+              <button class="icon-btn js-fav" type="button" aria-label="收藏这条洞察">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">与大象餐谋传媒合作前，你可能想知道</h2>
+      <div style="margin-top:28px;max-width:900px;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作一般从哪个环节开始？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常从一次门店诊断开始。我们会到店观察出品、动线、服务与周边竞争，用一到两次沟通确认品牌定位方向，再决定是先做内容资产还是先做投放节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只有一家门店，适合做品牌营销策划吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。单店更需要把有限的预算集中在清晰定位与稳定内容上。我们会优先解决“说清楚”和“拍得出来”两件事，避免过早铺开无效渠道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">餐饮短视频内容运营多久能看到效果？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同业态差异较大。通常内容资产搭建期需要数周，稳定发布后进入观察与调优阶段。我们更关注进店转化与复购数据，而不是单纯的播放量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">达人探店是必选项吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。是否合作达人取决于门店所处商圈与目标客群。若门店自然内容已能稳定获客，我们会把预算转向私域与复购设计，避免重复投入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服务是否覆盖非本地城市？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。线上策略、内容策划与账号运营支持远程协作，需要现场拍摄或门店诊断时，团队会集中安排到店行程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="contactTitle">先聊清楚，再谈合作</h2>
+        <p>告诉我们你的门店业态、所在商圈与当前最困扰的问题，大象餐谋传媒会用一次诊断式沟通，给出可执行的下一步建议。无论是否合作，这次沟通都希望你能带走点有用的东西。</p>
+        <div class="hero-actions">
+          <a href="mailto:hello@daxiangcanmou.com" class="btn btn-primary">发送需求邮件</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="container">
+    <h2 id="footerTitle" style="position:absolute;left:-9999px;">页脚信息</h2>
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:12px;">
+          <span class="mark" aria-hidden="true">象</span>
+          <span>大象餐谋传媒<small style="color:#a9c9c3;">餐饮品牌增长伙伴</small></span>
+        </div>
+        <p class="footer-note">聚焦餐饮赛道的品牌营销与内容运营机构，围绕定位、视觉、短视频与私域复购提供一体化服务。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">服务体系</a></li>
+          <li><a href="#cases">案例观察</a></li>
+          <li><a href="#insight">行业洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#services">餐饮品牌营销策划</a></li>
+          <li><a href="#services">餐饮短视频内容运营</a></li>
+          <li><a href="#services">门店视觉与内容资产</a></li>
+          <li><a href="#services">私域复购设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="mailto:hello@daxiangcanmou.com">hello@daxiangcanmou.com</a></li>
+          <li>工作日 10:00–19:00</li>
+          <li>支持远程协作与到店诊断</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大象餐谋传媒 · 餐饮品牌营销与内容运营</span>
+      <span>本页内容用于品牌介绍与方法说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if(navToggle && navList){
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navList.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可粘贴分享给同事'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var searchInput = document.getElementById('caseSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchText = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      if(!numEl) return;
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这条洞察' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏，方便稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // 关闭其他项，保持页面整洁
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          var p = other.nextElementSibling;
+          if(p) p.style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        if(panel) panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        if(panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ backTop.classList.add('show'); }
+      else{ backTop.classList.remove('show'); }
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大象餐谋传媒",
+  "alternateName": "大象餐谋",
+  "url": "https://www.daxiangcanmou.com/",
+  "description": "大象餐谋传媒专注餐饮品牌营销策划与餐饮短视频内容运营，提供品牌定位、门店视觉、达人探店与私域复购的一体化服务。",
+  "email": "hello@daxiangcanmou.com",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "knowsAbout": ["餐饮品牌营销策划","餐饮短视频内容运营","门店视觉设计","私域复购","达人探店"],
+  "sameAs": [],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"餐饮品牌营销策划"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"餐饮短视频内容运营"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"门店视觉与内容资产搭建"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"私域承接与复购设计"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大象餐谋传媒官网",
+  "url": "https://www.daxiangcanmou.com/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type":"Organization","name":"大象餐谋传媒"}
+}
+</script>
+</body>
+</html>
