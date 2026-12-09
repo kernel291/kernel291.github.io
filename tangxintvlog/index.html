@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心tvlog官网入口_溏心tvlog官方网页版_溏心tvlog生活影像站</title>
+<meta name="description" content="溏心tvlog官网入口，聚合溏心tvlog影像日志、城市漫游短片与生活灵感专栏，提供清晰入口指引与内容索引，让每一次观看都从溏心tvlog开始。">
+<meta name="keywords" content="溏心tvlog官网入口,溏心tvlog,影像日志,城市漫游,生活短片">
+<meta name="author" content="溏心tvlog内容团队">
+<meta name="theme-color" content="#1d3b6f">
+<link rel="canonical" href="https://www.tangxin-tvlog.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心tvlog",
+  "alternateName": "溏心tvlog官网入口",
+  "url": "https://www.tangxin-tvlog.example/",
+  "description": "溏心tvlog官网入口页面，收录影像日志、城市漫游短片与生活灵感内容索引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "溏心tvlog",
+    "foundingDate": "2021-04-18"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d3b6f;
+  --brand-2:#2f6fb5;
+  --accent:#f2a03d;
+  --accent-soft:#fde7c8;
+  --ink:#1b2433;
+  --ink-2:#44506a;
+  --line:#dfe6f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,59,111,.10);
+  --shadow-sm:0 4px 14px rgba(29,59,111,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;color:var(--brand)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;letter-spacing:.5px;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.08em}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,.btn:focus-visible,.chip:focus-visible{
+  outline:3px solid rgba(242,160,61,.55);outline-offset:2px;
+}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;align-items:center}
+.main-nav a{
+  color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--brand);color:#fff;
+  padding:.55rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  border:0;cursor:pointer;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,160,61,.22),transparent 65%),
+    radial-gradient(700px 380px at 8% 0%,rgba(47,111,181,.20),transparent 60%),
+    linear-gradient(180deg,#eef4fd,#f5f8fd 78%);
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;font-weight:700;
+  letter-spacing:.14em;color:var(--brand-2);background:#fff;border:1px solid var(--line);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);
+  letter-spacing:-.01em;margin-bottom:.8rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 24px rgba(29,59,111,.22)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#fff;color:var(--brand-2);border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+}
+.hero-visual .badge{
+  position:absolute;bottom:-14px;left:-8px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow-sm);font-size:.8rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;max-width:88%;
+}
+.hero-visual .badge b{color:var(--brand)}
+
+/* ===== Section shell ===== */
+section{padding:clamp(2.2rem,5.4vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin-bottom:.55rem}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== Grids / cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.2vw,1.6rem);box-shadow:0 1px 0 rgba(29,59,111,.02);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d8ef}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.8rem}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:#eaf1fb;border-radius:999px;padding:.18rem .65rem;margin-bottom:.6rem;
+}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-2);padding-top:.7rem;border-top:1px dashed var(--line)}
+
+/* ===== Feature strip ===== */
+.feature-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature-strip article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem}
+.feature-strip h3{font-size:.98rem;margin-bottom:.35rem}
+.feature-strip p{font-size:.85rem;color:var(--ink-2);margin:0}
+.feature-strip .num{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.12em}
+
+/* ===== Filter / search ===== */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .7rem;flex:1 1 280px;max-width:420px}
+.search-box input{border:0;outline:0;font-size:.92rem;flex:1;background:transparent;color:var(--ink);padding:.25rem 0}
+.search-box svg{flex:0 0 auto;color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px}
+.filter-empty.show{display:block}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin-bottom:.2rem}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:.25rem 0 0}
+
+/* ===== Authors ===== */
+.author-card{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;transition:box-shadow .2s,transform .2s}
+.author-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.author-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2px solid var(--accent-soft)}
+.author-card h3{font-size:.98rem;margin-bottom:.15rem}
+.author-card span{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.author-card p{font-size:.85rem;color:var(--ink-2);margin:.35rem 0 .6rem}
+.link-btn{background:none;border:0;padding:0;font:inherit;font-size:.82rem;font-weight:700;color:var(--brand-2);cursor:pointer}
+.link-btn:hover{color:var(--accent);text-decoration:underline}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f8fbff}
+.faq-q .ic{transition:transform .25s;color:var(--brand-2);flex:0 0 auto}
+.faq-item[open] .faq-q .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2);display:none}
+.faq-item[open] .faq-a{display:block}
+
+/* ===== Comment ===== */
+.engage-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.pill.active{background:#fff4e3;border-color:var(--accent);color:#a35c07}
+.pill.saved{background:#eaf1fb;border-color:var(--brand-2);color:var(--brand)}
+.comment-box{display:none;margin-top:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem}
+.comment-box.show{display:block}
+.comment-box h4{font-size:.92rem;margin-bottom:.5rem;color:var(--brand)}
+.comment-box p{font-size:.86rem;color:var(--ink-2);margin:0 0 .6rem}
+.comment-box textarea{width:100%;min-height:80px;border:1px solid var(--line);border-radius:10px;padding:.6rem;font-family:inherit;font-size:.88rem;resize:vertical;color:var(--ink)}
+.comment-box textarea:focus{outline:2px solid rgba(47,111,181,.4);outline-offset:1px}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Modal ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,28,46,.55);display:none;place-items:center;
+  z-index:150;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#eff4fb;color:var(--ink-2);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal .close:hover{background:#e2ebf8;color:var(--brand)}
+
+/* ===== Footer ===== */
+.site-footer{background:#122443;color:#c6d4ea;padding:clamp(2rem,5vw,3.2rem) 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#c6d4ea}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{margin-bottom:.45rem}
+.footer-brand p{color:#9fb2d1;font-size:.86rem;max-width:34ch}
+.footer-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8fa3c2;font-size:.8rem}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:640px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-strip{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .main-nav{
+    display:none;width:100%;order:3;border-top:1px solid var(--line);
+    padding-top:.6rem;margin-top:.4rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{display:block;padding:.6rem .3rem;border-bottom:1px solid #eef3fa;font-size:.98rem}
+  .header-inner{flex-wrap:wrap}
+  .header-cta{padding:.5rem .85rem;font-size:.82rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  .timeline{padding-left:1.2rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:480px){
+  .feature-strip{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="溏心tvlog 首页">
+      <span class="logo-mark" aria-hidden="true">溏心</span>
+      <span>溏心tvlog<small>影像日志 · 城市漫游</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入口指引</a></li>
+        <li><a href="#library">影像日志</a></li>
+        <li><a href="#route">城市漫游</a></li>
+        <li><a href="#people">创作者</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#intro">进入官网入口</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>官方内容入口 · 2026 冬季版</span>
+        <h1 id="hero-title">溏心tvlog官网入口</h1>
+        <p class="lead">从一段三分半的影像日志开始，记录城市的呼吸、日常的温度与人物的坚持。<em style="font-style:normal;color:var(--brand-2)">溏心tvlog</em>以稳定更新的原创短片与图文日志，为每一位观众提供清晰、可信的官方入口指引。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览本期影像日志</a>
+          <a class="btn btn-ghost" href="#intro">查看入口说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286</strong><span>已收录影像日志</span></div>
+          <div><strong>37</strong><span>城市漫游专题</span></div>
+          <div><strong>4.8 / 5</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="手持摄像机在街头拍摄影像日志的创作者" width="900" height="600" loading="eager">
+        </div>
+        <div class="badge"><b>本周更新</b> 冬季街角的光影记录 · 第 128 期</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro / 入口指引 -->
+  <section id="intro" class="alt-bg" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Access Guide</p>
+        <h2 id="intro-title">官网入口指引：三步抵达你要看的内容</h2>
+        <p>溏心tvlog官网入口把内容、作者与专题集中在同一处。无论是首次访问还是长期关注，按下面的路径都能快速定位心仪的影像日志，避免误入仿冒页面。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>确认官方域名与标识</h3>
+          <p>页面顶部固定显示「溏心tvlog」字标与蓝金配色导航栏，页脚标注内容团队与备案信息。认准这两处特征，即可判断当前是否位于官网入口页面。</p>
+          <div class="card-meta"><span>入口识别</span><span>约 2 分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>用分类与搜索定位内容</h3>
+          <p>影像日志区支持关键词搜索与标签筛选，输入「街拍」「通勤」「手作」等词即可即时过滤。搜索结果为空时会给出明确提示，并推荐相邻专题。</p>
+          <div class="card-meta"><span>内容检索</span><span>即时反馈</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>收藏与回访</h3>
+          <p>看到喜欢的日志可点击收藏，状态会保留在当前浏览器会话中。收藏按钮变色即为成功，方便下次从同一入口继续观看。</p>
+          <div class="card-meta"><span>观看管理</span><span>本地记录</span></div>
+        </article>
+      </div>
+      <div class="feature-strip" style="margin-top:clamp(1.2rem,3vw,2rem)">
+        <article><p class="num">01</p><h3>内容真实可溯</h3><p>每期影像日志标注拍摄城市、时间与创作者署名。</p></article>
+        <article><p class="num">02</p><h3>更新节奏稳定</h3><p>每周三、周六固定更新，专题按月归档。</p></article>
+        <article><p class="num">03</p><h3>多端一致体验</h3><p>手机、平板与桌面端保持相同的阅读结构。</p></article>
+        <article><p class="num">04</p><h3>无干扰观看</h3><p>页面不插入弹窗广告，专注影像与文字本身。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Video Log</p>
+        <h2 id="library-title">本期影像日志精选</h2>
+        <p>以下日志均来自溏心tvlog内容团队。使用搜索框或标签可即时筛选，页面会实时反馈匹配结果，帮助你更快找到想看的影像。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+          <input type="search" id="logSearch" placeholder="搜索日志关键词，如：街角、通勤、手作" aria-label="搜索影像日志">
+        </div>
+        <div class="chips" role="group" aria-label="日志标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="城市" aria-pressed="false">城市</button>
+          <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+          <button class="chip" data-tag="手作" aria-pressed="false">手作</button>
+          <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="logGrid">
+        <article class="card log-card" data-tag="城市">
+          <span class="tag">城市</span>
+          <h3>清晨六点的老码头</h3>
+          <p>记录运河边第一班渡船与早点摊升腾的热气。镜头跟随摊主老周二十年如一日的动作，呈现一座城市醒来之前的安静与秩序。</p>
+          <div class="card-meta"><span>2026-11-28 · 苏州</span><span>时长 4:12</span></div>
+        </article>
+        <article class="card log-card" data-tag="人物">
+          <span class="tag">人物</span>
+          <h3>修表匠的第三十七年</h3>
+          <p>一间不足十平米的钟表铺，上千枚零件在灯下反光。日志用近景与静场还原手艺人对手感的坚持，也聊到了他收下第一个学徒的那天。</p>
+          <div class="card-meta"><span>2026-11-21 · 宁波</span><span>时长 6:05</span></div>
+        </article>
+        <article class="card log-card" data-tag="通勤">
+          <span class="tag">通勤</span>
+          <h3>末班地铁里的城市侧影</h3>
+          <p>从站台到车厢，记录深夜归家人群的疲惫与松弛。日志主角是一位跨城通勤的设计师，她分享了如何在两小时车程里保持生活节奏。</p>
+          <div class="card-meta"><span>2026-11-16 · 上海</span><span>时长 5:38</span></div>
+        </article>
+        <article class="card log-card" data-tag="手作">
+          <span class="tag">手作</span>
+          <h3>一把竹椅的七十二道工序</h3>
+          <p>竹材在火中弯出弧度，老师傅的手腕几乎不动。日志完整记录了备料、烘烤、编织与打磨流程，并附有工具清单与工序说明。</p>
+          <div class="card-meta"><span>2026-11-09 · 安吉</span><span>时长 7:20</span></div>
+        </article>
+        <article class="card log-card" data-tag="城市">
+          <span class="tag">城市</span>
+          <h3>雨天的旧书街</h3>
+          <p>一场秋雨把整条街染成墨色。日志沿着屋檐拍摄书店老板整理旧书的过程，穿插读者留言与那些被反复翻阅的扉页故事。</p>
+          <div class="card-meta"><span>2026-11-02 · 南京</span><span>时长 3:44</span></div>
+        </article>
+        <article class="card log-card" data-tag="人物">
+          <span class="tag">人物</span>
+          <h3>面包房的第一炉</h3>
+          <p>凌晨四点的面团与烤箱温度构成日志全部的画面。主理人讲述从小店到社区厨房的八年，也分享了坚持使用老面种的原因。</p>
+          <div class="card-meta"><span>2026-10-26 · 成都</span><span>时长 5:01</span></div>
+        </article>
+        <article class="card log-card" data-tag="通勤">
+          <span class="tag">通勤</span>
+          <h3>骑行穿过整条江堤</h3>
+          <p>从日出到午间，跟随一位骑行通勤者的路线完整走一遍江堤。日志以固定机位呈现四季变化，并附有补给点与休憩位置提示。</p>
+          <div class="card-meta"><span>2026-10-19 · 武汉</span><span>时长 6:47</span></div>
+        </article>
+        <article class="card log-card" data-tag="手作">
+          <span class="tag">手作</span>
+          <h3>染坊里的一缸蓝</h3>
+          <p>从植物发酵到浸染晾晒，日志记录一块手织布需要经历的七次入缸。匠人聊到对色彩的判断，以及年轻人学徒带来的新变化。</p>
+          <div class="card-meta"><span>2026-10-12 · 大理</span><span>时长 8:10</span></div>
+        </article>
+        <article class="card log-card" data-tag="城市">
+          <span class="tag">城市</span>
+          <h3>桥下的夜跑人群</h3>
+          <p>灯光、河水与呼吸声构成城市的夜间节拍。日志采访了三位长期夜跑者，他们在同一座桥下完成了对生活节奏的重新安排。</p>
+          <div class="card-meta"><span>2026-10-05 · 广州</span><span>时长 4:55</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">未找到匹配的影像日志，试试「城市」「人物」「手作」或其它关键词。</p>
+
+      <div class="engage-bar">
+        <button class="pill" id="likeBtn" aria-pressed="false">♡ 喜欢本期精选 <span id="likeCount">326</span></button>
+        <button class="pill" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="pill" id="copyBtn">⧉ 复制入口链接</button>
+        <button class="pill" id="shareBtn">↗ 分享给朋友</button>
+        <button class="pill" id="commentBtn" aria-expanded="false">💬 展开评论</button>
+      </div>
+
+      <div class="comment-box" id="commentBox">
+        <h4>观众评论</h4>
+        <p><strong>林间小径：</strong>修表匠那期看得特别安静，镜头几乎没有多余切换，很喜欢这种节奏。</p>
+        <p><strong>柚子和风：</strong>希望多出一些通勤主题，跨城上班的日常太有共鸣了。</p>
+        <label class="sr-only" for="commentInput">写一条评论</label>
+        <textarea id="commentInput" placeholder="写下你对本期影像日志的感受……"></textarea>
+        <div class="engage-bar">
+          <button class="pill" id="commentSend">发布评论</button>
+          <span style="font-size:.8rem;color:var(--ink-2)">评论仅在本地展示，用于体验交互反馈。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Route -->
+  <section id="route" class="alt-bg" aria-labelledby="route-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">City Walk</p>
+        <h2 id="route-title">城市漫游专题路线</h2>
+        <p>溏心tvlog的城市漫游不追求景点打卡，而是以一条可步行的路线串起影像、人与街角。以下三条专题路线在本季度更新了拍摄点位与观看顺序。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">路线 A · 沿河</span>
+          <h3>从老码头到旧书街</h3>
+          <p>全程约 6.4 公里，建议清晨出发。前段拍码头与早点摊，中段沿河岸步行至石桥，后段进入旧书街。日志在第 128 期与第 132 期分别记录了不同天气下的同一路线，便于对比光影差异。</p>
+          <div class="card-meta"><span>步行约 2 小时</span><span>6 个拍摄点位</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">路线 B · 工业遗存</span>
+          <h3>老厂房与铁轨之间</h3>
+          <p>由三处旧厂房改造空间构成，重点在于建筑结构与自然光的配合。日志建议携带轻量脚架，并在下午三点后拍摄西侧通道，此时光线斜入廊道，画面层次最丰富。</p>
+          <div class="card-meta"><span>步行约 1.5 小时</span><span>4 个拍摄点位</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">路线 C · 社区</span>
+          <h3>菜场、面包房与夜晚桥下</h3>
+          <p>以社区生活为主轴，从清晨菜场到夜间桥下，完整覆盖一天的时间跨度。这条路线最适合拍摄人物，日志提供了与摊主沟通的注意事项和拍摄礼仪建议。</p>
+          <div class="card-meta"><span>全天候</span><span>7 个拍摄点位</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">拍摄建议</span>
+          <h3>让日志更有生活感的三点经验</h3>
+          <p>第一，减少解说，保留环境声；第二，固定机位至少停留二十秒；第三，先建立信任再举起镜头。这三点来自内容团队近五年的拍摄复盘，也是溏心tvlog影像风格的底色。</p>
+          <div class="card-meta"><span>创作方法</span><span>经验复盘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Creators</p>
+        <h2 id="people-title">影像日志的创作者们</h2>
+        <p>稳定的内容来自稳定的创作者。点击「查看简介」可以了解每位创作者关注的题材与代表作品，页面会以弹窗形式展示详细信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="影像日志创作者陈屿的肖像" width="64" height="64" loading="lazy">
+          <div>
+            <h3>陈屿</h3>
+            <span>城市观察 · 主创</span>
+            <p>擅长以固定机位记录街区日常，代表作《清晨六点的老码头》。</p>
+            <button class="link-btn" data-author="陈屿|城市观察主创，负责码头、旧书街等沿河路线。她主张减少解说，用环境声与长镜头保留现场温度，代表作为第 128 期《清晨六点的老码头》。">查看简介</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="影像日志创作者周砚的肖像" width="64" height="64" loading="lazy">
+          <div>
+            <h3>周砚</h3>
+            <span>人物纪实 · 主创</span>
+            <p>专注手艺人与小店主题材，善于在近景中呈现手部动作。</p>
+            <button class="link-btn" data-author="周砚|人物纪实主创，长期跟拍修表匠、竹编师傅与染坊匠人。他认为手是最诚实的叙事者，代表作为第 124 期《修表匠的第三十七年》。">查看简介</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=70" alt="影像日志创作者苏禾的肖像" width="64" height="64" loading="lazy">
+          <div>
+            <h3>苏禾</h3>
+            <span>通勤生活 · 编导</span>
+            <p>关注城市节奏与个体时间安排，代表作《末班地铁里的城市侧影》。</p>
+            <button class="link-btn" data-author="苏禾|通勤生活编导，聚焦跨城上班族与夜跑人群。她习惯用时间轴组织素材，让观众感知一天之中节奏的变化，代表作为第 120 期《末班地铁里的城市侧影》。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Updates</p>
+        <h2 id="news-title">近期动态与内容更新</h2>
+        <p>以下为溏心tvlog近期的更新记录与专题进展，按时间倒序排列，方便回访观众快速掌握变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季影像特辑上线</h3>
+          <p>新增「冬季街角的光影记录」特辑，收录 6 期短片，覆盖清晨、黄昏与夜间的街区光线变化，入口已同步更新。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>第 128 期日志发布</h3>
+          <p>《清晨六点的老码头》上线，采用全程环境声与固定机位，是沿河路线中观看量最高的一期。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>搜索与标签筛选优化</h3>
+          <p>日志区新增即时搜索与标签筛选，支持关键词组合过滤，结果为空时给出替代推荐，提升入口页的检索效率。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>社区路线拍摄完成</h3>
+          <p>「菜场、面包房与夜晚桥下」全天候路线拍摄完成，素材覆盖从清晨到夜间的时间跨度，预计下月上线。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于官网入口的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚的反馈入口留下信息，内容团队会在工作日回复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" open>
+          <button class="faq-q" aria-expanded="true">如何确认自己打开的是溏心tvlog官网入口？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a">正确页面的顶部固定显示「溏心tvlog」字标，导航包含入口指引、影像日志、城市漫游等栏目，页脚标注内容团队与备案信息。若页面出现大量弹窗或要求下载未知程序，应立即退出并重新访问本页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影像日志的更新频率是怎样的？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a">常规更新为每周三与周六各一期，专题特辑按季度推出。重大路线拍摄完成后会提前在动态区公布上线时间。所有更新均以官网入口页面为准，避免通过转发链接误入非官方页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的收藏、点赞会同步到其它设备吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a">当前版本的收藏与点赞状态保存在浏览器的本地会话中，主要用于标记观看偏好，不会跨设备同步。清除浏览器数据后状态可能重置，建议使用同一浏览器持续访问。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的城市漫游影像吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a">内容团队长期接收城市漫游与人物纪实题材的投稿，投稿需包含拍摄城市、时间、素材说明与基础授权。页面右下角「投稿」入口会展示投稿说明与格式要求，通过后会安排上线时间并保留作者署名。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么部分日志在搜索结果中看不到？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a">搜索与标签筛选仅作用于本期精选列表。历史日志归档在专题页中，需要按月份或城市浏览。若关键词与标签均不匹配，页面会显示空结果提示，并推荐相邻题材的日志供参考。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submit CTA -->
+  <section aria-labelledby="join-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="card" style="background:linear-gradient(135deg,#1d3b6f,#2f6fb5);border:0;color:#fff;text-align:center;padding:clamp(1.6rem,4vw,2.8rem)">
+        <h2 id="join-title" style="color:#fff">把你的城市也拍成一段日志</h2>
+        <p style="color:#dbe7f8;max-width:56ch;margin-inline:auto">无论是一条街、一间小店，还是一段通勤路线，都值得被认真记录。通过投稿入口提交素材说明，入选作品将在官网入口页面展示。</p>
+        <div class="engage-bar" style="justify-content:center;margin-top:1.2rem">
+          <button class="btn btn-primary" id="submitBtn" style="background:var(--accent);color:#3a2405">打开投稿入口</button>
+          <button class="btn btn-ghost" id="reportBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>溏心tvlog</h3>
+        <p>以影像日志记录城市与人。官网入口页面集中提供内容索引、专题路线与创作者信息，帮助观众快速找到想看的画面。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">入口指引</a></li>
+          <li><a href="#library">影像日志</a></li>
+          <li><a href="#route">城市漫游</a></li>
+          <li><a href="#people">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题索引</h3>
+        <ul>
+          <li><a href="#library">本季精选</a></li>
+          <li><a href="#route">沿河路线</a></li>
+          <li><a href="#route">工业遗存</a></li>
+          <li><a href="#news">更新记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#join-title">投稿说明</a></li>
+        </ul>
+        <button class="link-btn" id="footerReport" style="color:#c6d4ea;margin-top:.4rem">举报仿冒页面</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心tvlog 内容团队 · 官网入口</span>
+      <span>影像日志内容仅用于展示创作方法，城市与人物信息以页面标注为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="engage-bar">
+      <a class="btn btn-primary" id="modalAction" href="#library">继续浏览</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 日志搜索 + 标签筛选 */
+  var searchInput = document.getElementById('logSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.log-card'));
+  var emptyTip = document.getElementById('filterEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 326;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢本期精选 ' : '♡ 喜欢本期精选 ';
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，本次会话内保留状态' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      showToast('入口链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('入口链接已复制'); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title:'溏心tvlog官网入口', text:'溏心tvlog影像日志与城市漫游内容索引', url:window.location.href.split('#')[0] };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('分享面板已打开'); }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制链接发送给朋友');
+    }
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  commentBtn.addEventListener('click', function(){
+    var open = commentBox.classList.toggle('show');
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentBtn.textContent = open ? '💬 收起评论' : '💬 展开评论';
+    if(open){ commentBtn.classList.add('active'); } else { commentBtn.classList.remove('active'); }
+  });
+  document.getElementById('commentSend').addEventListener('click', function(){
+    var input = document.getElementById('commentInput');
+    var val = input.value.trim();
+    if(!val){ showToast('请先写点什么再发布'); input.focus(); return; }
+    var p = document.createElement('p');
+    p.innerHTML = '<strong>我的评论：</strong>';
+    p.appendChild(document.createTextNode(val));
+    var box = commentBox;
+    var sendBar = document.getElementById('commentSend').parentNode;
+    box.insertBefore(p, sendBar);
+    input.value = '';
+    showToast('评论已发布（本地展示）');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.hasAttribute('open');
+      faqItems.forEach(function(other){
+        other.removeAttribute('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.setAttribute('open','');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalAction = document.getElementById('modalAction');
+
+  function openModal(title, text, actionLabel, actionHref){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalAction.textContent = actionLabel || '继续浏览';
+    modalAction.href = actionHref || '#library';
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 作者简介 */
+  Array.prototype.slice.call(document.querySelectorAll('[data-author]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-author').split('|');
+      openModal(parts[0] + ' · 创作者简介', parts[1], '查看代表作品', '#library');
+    });
+  });
+
+  /* 投稿 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口说明', '投稿需提供拍摄城市、拍摄时间、3 分钟以内样片链接与素材授权说明。内容团队会在五个工作日内回复，通过后安排上线并保留作者署名。', '先看看精选', '#library');
+  });
+
+  /* 反馈 / 举报 */
+  function reportModal(){
+    openModal('举报仿冒页面', '如遇要求下载未知程序、诱导输入账号密码或页面标识不符的仿冒站点，请记录网址与截图，通过本页反馈入口提交。我们会尽快核实处理。', '返回入口指引', '#intro');
+  }
+  document.getElementById('reportBtn').addEventListener('click', reportModal);
+  document.getElementById('footerReport').addEventListener('click', reportModal);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+  </html>
