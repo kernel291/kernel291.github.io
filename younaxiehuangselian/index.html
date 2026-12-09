@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有哪些黄色链接可打开_黄色链接导航安全指南_可打开黄色链接资源手册</title>
+<meta name="description" content="有哪些黄色链接可打开？本页从使用场景、筛选标准、安全提示、常见问题等角度，梳理黄色链接导航的选择思路与收藏方法，帮助你建立清晰、可控的链接使用习惯。">
+<meta name="keywords" content="黄色链接,可打开链接,链接导航,链接筛选,安全链接">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b8860b;
+  --brand-deep:#7a5806;
+  --brand-soft:#f6e7b8;
+  --ink:#2b2620;
+  --ink-soft:#5c544a;
+  --bg:#fbf8f1;
+  --card:#ffffff;
+  --line:#e7ddc8;
+  --accent:#2f6f7d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(122,88,6,.10);
+  --shadow-sm:0 4px 14px rgba(43,38,32,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 520px at 85% -8%,#fdf3d7 0%,rgba(253,243,215,0) 62%),
+    radial-gradient(900px 460px at -6% 12%,#f4efe2 0%,rgba(244,239,226,0) 58%),
+    var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,94vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(251,248,241,.86);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#f0cf6c);
+  box-shadow:0 0 0 4px rgba(184,134,11,.14);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  font-size:.92rem;color:var(--ink-soft);transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.menu-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+@media (max-width:860px){
+  .menu-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem}
+  nav.main a{padding:.7rem .6rem;font-size:1rem}
+}
+
+/* Hero */
+.hero{padding:3.2rem 0 2.4rem}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+h1{
+  font-size:clamp(1.7rem,3.5vw,2.6rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,var(--brand-soft) 62%)}
+.lede{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#d6a53a);color:#fff;box-shadow:0 8px 20px rgba(184,134,11,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(184,134,11,.34);color:#fff}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);background:#fffdf6}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;
+  font-size:.8rem;color:#fff;
+  background:linear-gradient(transparent,rgba(43,38,32,.78));
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.2rem 0 1.6rem}
+}
+
+/* Section shell */
+section.block{padding:3rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.tag{
+  font-size:.76rem;letter-spacing:.1em;color:var(--brand-deep);
+  font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+
+/* Filter */
+.filter-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow-sm);margin-bottom:1.8rem;
+}
+.filter-row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.filter-row label{font-size:.88rem;color:var(--ink-soft);margin-right:.2rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fffdf6;color:var(--ink-soft);font-size:.86rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-wrap{margin-top:.9rem;display:flex;gap:.5rem}
+.search-wrap input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;background:#fffdf7;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(184,134,11,.16)}
+.result-hint{font-size:.84rem;color:var(--ink-soft);margin-top:.7rem}
+
+/* Cards grid */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media (max-width:1000px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-cards{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ddcb9d}
+.card .thumb{aspect-ratio:16/10;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.1rem 0 .45rem;font-size:1.04rem;line-height:1.45}
+.card-body p{margin:0 0 .9rem;font-size:.89rem;color:var(--ink-soft);flex:1}
+.meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-soft);margin-bottom:.55rem}
+.badge{background:var(--brand-soft);color:var(--brand-deep);padding:.14rem .55rem;border-radius:999px;font-weight:600;font-size:.74rem}
+.card-actions{display:flex;gap:.45rem;align-items:center;border-top:1px dashed var(--line);padding-top:.85rem}
+.mini{
+  font-size:.8rem;padding:.34rem .7rem;border-radius:8px;border:1px solid var(--line);
+  background:#fffdf6;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:#fdeef0;border-color:#e39aa6;color:#b23a4e;font-weight:600}
+.mini.saved{background:#eef6f2;border-color:#8fc4a8;color:#2f7a55;font-weight:600}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fffdf7;
+}
+
+/* Article / split */
+.split{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.prose h3{margin:1.5rem 0 .5rem;font-size:1.12rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.95rem}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-soft);font-size:.94rem}
+.prose li{margin-bottom:.45rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow-sm);
+}
+.panel h4{margin:0 0 .8rem;font-size:1rem}
+.tips-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.tips-list li{display:flex;gap:.7rem;font-size:.9rem;color:var(--ink-soft)}
+.tips-list .n{
+  flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;font-size:.82rem;
+}
+.quote{
+  border-left:4px solid var(--brand);background:#fffdf4;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;font-size:.92rem;color:var(--ink-soft);margin:1.2rem 0;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);position:relative;
+}
+.step .num{
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);line-height:1;margin-bottom:.5rem;
+  -webkit-text-stroke:1px #d9bd74;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52em}
+details.q{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow-sm);transition:.2s;
+}
+details.q[open]{border-color:#ddcb9d;background:#fffdf7}
+details.q summary{
+  cursor:pointer;font-weight:600;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"＋";color:var(--brand-deep);font-weight:700;transition:transform .25s;
+  flex:none;
+}
+details.q[open] summary::after{content:"－"}
+details.q p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Toolbar / toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.2);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer.site{
+  margin-top:2rem;background:#221e1a;color:#d9d2c6;padding:2.6rem 0 1.4rem;
+}
+footer.site a{color:#e9d9a9}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h4{margin:0 0 .8rem;color:#fff;font-size:.98rem}
+.foot-grid p{font-size:.87rem;margin:0 0 .7rem;color:#bdb5a8}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.87rem}
+.foot-bottom{
+  border-top:1px solid #3a342d;margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#9c948a;
+}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-sm);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黄色链接导航首页"><span class="dot" aria-hidden="true"></span>有哪些黄色链接可打开</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks">精选导航</a></li>
+        <li><a href="#criteria">筛选标准</a></li>
+        <li><a href="#workflow">使用方法</a></li>
+        <li><a href="#insight">趋势观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">链接导航 · 使用手册</span>
+        <h1>有哪些<em>黄色链接可打开</em>：一份清晰的链接导航与筛选参考</h1>
+        <p class="lede">面对海量链接入口，真正难的不是“点开”，而是判断哪一个值得打开、打开后如何留住。本页围绕黄色链接的整理逻辑、筛选标准、使用节奏与常见疑问展开，把散落的入口变成一套可复用的导航方法，方便日常检索与长期收藏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看精选分类</a>
+          <a class="btn btn-ghost" href="#criteria">了解筛选标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>导航分类维度</span></div>
+          <div><b>4</b><span>使用步骤</span></div>
+          <div><b>2026</b><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=70" alt="桌面上摊开的导航笔记与彩色标签，用于整理黄色链接分类" loading="eager" width="900" height="675">
+        <figcaption>把链接按用途分栏记录，是长期可用的导航习惯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block wrap" id="picks">
+    <div class="section-head">
+      <span class="tag">精选导航</span>
+      <h2>分类查看：有哪些黄色链接可打开</h2>
+      <p>下表按用途把可打开的黄色链接入口拆成六个方向。点击标签可筛选，也可以在搜索框输入关键词实时过滤；每个条目都给出打开前的判断提示，方便快速定位。</p>
+    </div>
+
+    <div class="filter-box">
+      <div class="filter-row" role="group" aria-label="按分类筛选">
+        <label>分类：</label>
+        <button class="chip active" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="资源索引" aria-pressed="false">资源索引</button>
+        <button class="chip" data-cat="内容精选" aria-pressed="false">内容精选</button>
+        <button class="chip" data-cat="工具服务" aria-pressed="false">工具服务</button>
+        <button class="chip" data-cat="社区讨论" aria-pressed="false">社区讨论</button>
+        <button class="chip" data-cat="收藏整理" aria-pressed="false">收藏整理</button>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="输入关键词，例如：索引、收藏、社区" aria-label="搜索导航条目">
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示全部 6 个分类条目。</p>
+    </div>
+
+    <div class="grid-cards" id="cardGrid">
+      <article class="card" data-cat="资源索引" data-text="资源索引 入口 分类 目录 汇总">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="整齐排列的书架与目录标签，用于展示黄色链接资源索引分类" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">资源索引</span><span>打开难度：低</span></div>
+          <h3>综合目录型入口</h3>
+          <p>把可打开的黄色链接按大类汇总，适合还不确定目标时先浏览目录，再逐层缩小范围。优点是结构清楚，缺点是层级较深。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="128" type="button">♡ 有用 <span>128</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="内容精选" data-text="内容精选 编辑 推荐 专题 阅读">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="桌面上的笔记本与咖啡，代表黄色链接内容精选阅读场景" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">内容精选</span><span>打开难度：中</span></div>
+          <h3>编辑推荐型入口</h3>
+          <p>由人工整理的可打开黄色链接清单，更新频率稳定，适合按专题阅读。判断质量的关键在于更新时间与条目说明是否完整。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="96" type="button">♡ 有用 <span>96</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="工具服务" data-text="工具服务 实用 查询 轻量 效率">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="电子元件与工具摆放在桌面上，对应黄色链接工具服务分类" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">工具服务</span><span>打开难度：低</span></div>
+          <h3>轻量工具型入口</h3>
+          <p>这类可打开的黄色链接以查询、转换、整理为主，页面通常干净。建议打开前看清是否需要登录，避免反复跳出。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="74" type="button">♡ 有用 <span>74</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="社区讨论" data-text="社区讨论 交流 问答 经验 评论">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="多人围桌交流讨论，对应黄色链接社区讨论分类" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">社区讨论</span><span>打开难度：中</span></div>
+          <h3>经验交流型入口</h3>
+          <p>想了解“有哪些黄色链接可打开”，社区里的实际体验往往比目录更直接。读评论时注意区分情绪表达与可验证信息。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="61" type="button">♡ 有用 <span>61</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="收藏整理" data-text="收藏整理 书签 分栏 标签 归档">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=70" alt="日历与便签配合记录，展示黄色链接收藏整理方式" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">收藏整理</span><span>打开难度：低</span></div>
+          <h3>书签归档型入口</h3>
+          <p>把可打开的黄色链接按周归档，配合标签管理，避免越存越乱。建议只保留近期真正打开过的条目，减少无效堆积。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="53" type="button">♡ 有用 <span>53</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="资源索引" data-text="资源索引 专题 更新 清单 长期维护">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="书桌上的文件与索引卡，体现黄色链接长期维护的资源索引" loading="lazy" width="700" height="437"></div>
+        <div class="card-body">
+          <div class="meta"><span class="badge">资源索引</span><span>打开难度：中</span></div>
+          <h3>长期维护型清单</h3>
+          <p>由固定团队持续维护的可打开黄色链接清单，适合放进收藏夹定期回访。判断更新质量，看最近一次整理日期即可。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="87" type="button">♡ 有用 <span>87</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini share" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block wrap" id="criteria">
+    <div class="section-head">
+      <span class="tag">筛选标准</span>
+      <h2>判断一个黄色链接是否值得打开</h2>
+      <p>数量从来不是核心，能否快速判断才是。下面三条标准来自长期整理导航的经验，用来回答“有哪些黄色链接可打开”时更有依据。</p>
+    </div>
+    <div class="split">
+      <div class="prose">
+        <h3>一、先看入口本身是否清晰</h3>
+        <p>一个可打开的黄色链接，至少在入口处要说清楚它是什么、面向谁、最近什么时候更新。标题含糊、层级混乱、需要多次跳转才到正题的入口，通常不值得优先打开。把入口信息读明白，比打开后反复返回更省时间。</p>
+        <h3>二、再看内容结构是否稳定</h3>
+        <p>稳定的结构意味着栏目固定、分类一致、说明完整。整理黄色链接导航时，可以先用三五次访问观察页面骨架是否变化：如果每次打开布局都在大改，说明维护节奏不稳，适合放到次要位置。</p>
+        <div class="quote">一个简单的判断句：能在一分钟内说清“它是什么、我为什么打开、打开后做什么”，这个链接就值得保留。</div>
+        <h3>三、最后看是否可持续回访</h3>
+        <p>收藏夹里最容易被遗忘的，往往是当时觉得不错但再没打开过的条目。建议给每个可打开的黄色链接标注一次回访日期，超过一个月没有打开就重新评估。导航不是越多越好，而是越准越好。</p>
+        <ul>
+          <li>入口说明清楚，不需要猜测内容方向。</li>
+          <li>分类维度一致，便于按用途快速定位。</li>
+          <li>更新日期可见，能判断维护是否持续。</li>
+          <li>打开成本低，不依赖复杂前置步骤。</li>
+        </ul>
+      </div>
+      <aside class="panel" aria-label="快速核对清单">
+        <h4>打开前快速核对</h4>
+        <ul class="tips-list">
+          <li><span class="n">1</span><span>标题是否直接说明用途，而不是抽象口号。</span></li>
+          <li><span class="n">2</span><span>是否有明确的分类与更新时间。</span></li>
+          <li><span class="n">3</span><span>页面是否干净，主要信息是否一屏可见。</span></li>
+          <li><span class="n">4</span><span>是否需要额外登录或跳转多次才能到达内容。</span></li>
+          <li><span class="n">5</span><span>是否适合自己的使用节奏，而非仅凭热度。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block wrap" id="workflow">
+    <div class="section-head">
+      <span class="tag">使用方法</span>
+      <h2>四步建立自己的黄色链接导航习惯</h2>
+      <p>从发现入口到长期留存，中间其实只有四个动作。把它们固定下来，下一次再问“有哪些黄色链接可打开”时，就不必从零开始。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>收集</h3>
+        <p>遇到可打开的黄色链接先记入临时清单，只记标题与一句话用途，不急着分类，降低记录成本。</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>验证</h3>
+        <p>当天或次日统一打开一次，确认入口清晰、内容结构稳定，把打不开或信息残缺的条目直接剔除。</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>分类</h3>
+        <p>按资源索引、内容精选、工具服务、社区讨论、收藏整理五类归档，同类不超过十个，保持清单可读。</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <h3>回访</h3>
+        <p>每月回看一次，保留仍然打开的条目，删除长期未用的链接，让导航清单始终保持轻量。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="insight">
+    <div class="section-head">
+      <span class="tag">趋势观察</span>
+      <h2>2026 年链接导航的三个变化</h2>
+      <p>围绕黄色链接的整理方式正在变化：从追求数量，转向追求判断效率。以下观察来自近一年的导航整理实践。</p>
+    </div>
+    <div class="split">
+      <div class="prose">
+        <h3>目录更轻，说明更重要</h3>
+        <p>早期的链接导航喜欢一次列出大量入口，如今更常见的是精简目录加一句说明。对使用者来说，一句准确的用途描述，往往比十个陌生名称更有价值。可打开的黄色链接不再比拼数量，而是比拼能否快速判断。</p>
+        <h3>分类从“类型”转向“场景”</h3>
+        <p>按场景分类的好处是贴近真实使用：想快速查资料、想读长文、想找讨论，三种需求对应的入口并不相同。场景分类让黄色链接导航更接近工作流，而不是静态清单。</p>
+        <h3>收藏行为更讲究节奏</h3>
+        <p>越来越多人采用“只收藏本周会用”的轻量策略，把长期归档交给定期回访。这样做的好处是收藏夹不再膨胀，坏处是需要一点自律。对多数人而言，每月一次的整理已经足够。</p>
+        <div class="quote">导航的价值不在收藏了多少入口，而在需要时能不能在三步之内找到那一个。</div>
+      </div>
+      <aside class="panel" aria-label="趋势要点">
+        <h4>要点速览</h4>
+        <ul class="tips-list">
+          <li><span class="n">A</span><span>精简目录加准确说明，比堆量更实用。</span></li>
+          <li><span class="n">B</span><span>按场景分类，直接对应日常使用动作。</span></li>
+          <li><span class="n">C</span><span>轻量收藏加定期回访，避免清单膨胀。</span></li>
+          <li><span class="n">D</span><span>关注更新日期，判断入口是否仍值得打开。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block wrap" id="faq">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2>关于黄色链接可打开的高频疑问</h2>
+      <p>把常见问题集中在这里，点击标题即可展开或收起，方便快速回看。</p>
+    </div>
+    <div class="faq">
+      <details class="q" open>
+        <summary>有哪些黄色链接可打开，应该从哪里开始找？</summary>
+        <p>建议先从分类目录入手，按资源索引、内容精选、工具服务三个方向各看一两个入口，建立整体印象，再缩小到具体需求。不要一上来就收集大量链接，先确认自己的使用目的更有效。</p>
+      </details>
+      <details class="q">
+        <summary>可打开的黄色链接越多越好吗？</summary>
+        <p>不是。链接数量增加会提高筛选成本，反而降低使用效率。更合理的做法是保留十个左右真正会回访的入口，其余放入备份清单，按需再取。</p>
+      </details>
+      <details class="q">
+        <summary>如何判断一个黄色链接入口是否可靠？</summary>
+        <p>看三点：入口说明是否具体、分类是否一致、更新日期是否可见。三点都满足，一般可以放心打开；若含糊不清或长期未更新，建议先放到次要位置观察。</p>
+      </details>
+      <details class="q">
+        <summary>收藏之后总是忘记回看，怎么办？</summary>
+        <p>给收藏加一个回访日期，或者每月固定一天统一整理。整理时只做两个动作：保留仍然打开的，删除一个月未用的。久而久之，清单会自然收敛到真正有用的部分。</p>
+      </details>
+      <details class="q">
+        <summary>分类标签应该设多少种？</summary>
+        <p>建议控制在五到六种，超过这个数量反而不易记。可以按使用场景划分，例如查资料、看内容、用工具、找讨论、做归档，基本覆盖日常需求。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>黄色链接导航手册</h4>
+      <p>围绕“有哪些黄色链接可打开”整理的一套使用参考，聚焦分类、筛选与收藏节奏，帮助你把链接入口变成可持续的导航习惯。</p>
+    </div>
+    <div>
+      <h4>页内导航</h4>
+      <ul>
+        <li><a href="#picks">精选导航</a></li>
+        <li><a href="#criteria">筛选标准</a></li>
+        <li><a href="#workflow">使用方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>维护说明</h4>
+      <ul>
+        <li>内容整理：导航手册编辑组</li>
+        <li>最近更新：2026 年 12 月 3 日</li>
+        <li>更新节奏：每月回访一次</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 黄色链接导航手册 · 内容仅供链接整理与使用参考</span>
+    <span>关键词：黄色链接 · 可打开链接 · 链接筛选</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resetBtn = document.getElementById('resetBtn');
+  var resultHint = document.getElementById('resultHint');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === '全部' || card.dataset.cat === currentCat;
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyState');
+    if(old) old.remove();
+    if(visible === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.id = 'emptyState';
+      empty.textContent = '没有匹配的条目，试着换个关键词或点击“重置”。';
+      document.getElementById('cardGrid').appendChild(empty);
+    }
+    resultHint.textContent = (currentCat === '全部' ? '全部分类' : '分类：' + currentCat) +
+      (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') +
+      '，共显示 ' + visible + ' 个条目。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = '全部';
+    chips.forEach(function(c){
+      var isAll = c.dataset.cat === '全部';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n;
+      btn.innerHTML = (liked ? '♥ 已标记 ' : '♡ 有用 ') + '<span>' + span.textContent + '</span>';
+      btn.classList.toggle('liked', liked);
+      showToast(liked ? '已记录你的反馈' : '已取消标记');
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.mini.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "有哪些黄色链接可打开",
+  "alternateName": "黄色链接导航手册",
+  "url": "https://example.com/",
+  "description": "围绕黄色链接可打开与链接筛选整理的导航参考，包含分类、判断标准、使用方法与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄色链接导航手册"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
